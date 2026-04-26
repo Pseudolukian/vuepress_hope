@@ -1,4 +1,7 @@
 node_modules/
+src/*
+!src/.vuepress/
+!src/.vuepress/**
 src/.vuepress/.cache/
 src/.vuepress/.temp/
 src/.vuepress/dist/
